@@ -1,0 +1,247 @@
+/* Global Styles */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Main Container */
+.container {
+  width: 90%;
+  max-width: 1200px; /* Increased max-width for a broader layout */
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Navigation Bar */
+nav {
+  background: rgba(0, 0, 0, 0.85);
+  padding: 20px;
+  width: 100%;
+  text-align: center;
+  font-size: 24px; /* Slightly increased font size */
+  font-weight: bold;
+  letter-spacing: 1.2px;
+  color: #fff;
+  text-transform: uppercase;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Slight shadow for depth */
+}
+
+/* Card Design */
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 25px;
+  margin: 20px auto;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  width: 100%;
+  max-width: 400px;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+.card img {
+  max-width: 100%;
+  border-radius: 12px;
+  height: 220px;
+  object-fit: cover; /* Ensures images cover the space */
+}
+
+/* Movie Title */
+.card h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #2a5298;
+  margin: 15px 0;
+}
+
+/* Movie Description */
+.card p {
+  font-size: 1.2rem;
+  color: #7f8c8d;
+  margin-bottom: 20px;
+  height: 75px; /* Increased height for better readability */
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Dropdown Styling */
+select {
+  padding: 14px;
+  width: 250px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #fff;
+  font-size: 16px;
+  text-align: center;
+  margin-top: 15px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+select:hover {
+  border-color: #3498db;
+}
+
+select:focus {
+  border-color: #2980b9;
+  outline: none;
+  box-shadow: 0 0 8px rgba(0, 180, 219, 0.5);
+}
+
+/* Buttons */
+button {
+  padding: 14px 24px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(to right, #00b4db, #0083b0); /* Blue-Green */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  transition: background 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+  animation: pulse 1.8s infinite;
+  font-weight: bold;
+}
+
+button:hover {
+  background: linear-gradient(to right, #0083b0, #00b4db); /* Hover reverse */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+  transform: scale(1.03);
+}
+
+/* Button Disabled State */
+button:disabled {
+  background: #bdc3c7;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Ticket Card */
+.ticket-card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 25px;
+  width: 380px;
+  margin: 20px auto;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  font-size: 18px;
+  color: #333;
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  padding: 15px 0;
+  background: rgba(0, 0, 0, 0.85);
+  color: white;
+  width: 100%;
+  text-align: center;
+  font-size: 16px; /* Slightly increased font size */
+  position: relative;
+}
+
+/* Return Home Button */
+.return-home {
+  margin-top: 20px;
+  background: linear-gradient(to right, #28a745, #218838);
+  padding: 14px 24px;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+.return-home:hover {
+  background: linear-gradient(to right, #218838, #28a745);
+}
+
+/* Payment Container */
+.payment-container {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 35px;
+  border-radius: 18px;
+  width: 100%;
+  max-width: 420px;
+  margin: 30px auto;
+  text-align: center;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  color: #333;
+  animation: fadeIn 0.6s ease;
+}
+
+/* Payment Form */
+.payment-form {
+  padding: 25px;
+}
+
+/* Fieldset Styling */
+fieldset {
+  border: 2px solid #00b4db; /* Blue-Green Border */
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  transition: all 0.3s ease;
+}
+
+legend {
+  font-size: 20px;
+  font-weight: bold;
+  color: #00b4db;
+  padding: 0 12px;
+}
+
+/* Form Inputs */
+.payment-form input {
+  display: block;
+  width: 100%;
+  max-width: 330px;
+  padding: 14px;
+  margin: 18px auto;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.payment-form input:focus {
+  outline: none;
+  border-color: #00b4db;
+  box-shadow: 0 0 8px rgba(0, 180, 219, 0.5);
+  transform: scale(1.03);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
